@@ -1,0 +1,22 @@
+body {
+  background-color: powderblue;
+  font-family: Courier;
+  text-align: center
+}
+
+h1 {
+  color: blue;
+  font-size: 80px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+p {
+  color: green;
+}
+
+#footer {
+   bottom:0;
+   width:100%;
+   height:50px;   /* Height of the footer */
+}
